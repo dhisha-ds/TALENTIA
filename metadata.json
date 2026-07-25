@@ -1,0 +1,8 @@
+{
+  "name": "Talentia - SRM Easwari Culturals",
+  "description": "A premium, cinematic event showcase portfolio for the Annual Cultural Fest of SRM Easwari Engineering College.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
